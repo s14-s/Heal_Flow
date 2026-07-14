@@ -1,0 +1,9 @@
+{
+    "tag": "button",
+    "text": "Login",
+    "id": "login-btn",
+    "class": "",
+    "name": "",
+    "placeholder": null,
+    "type": "submit"
+}
